@@ -74,5 +74,5 @@ service's own `AGENTS.md`, to change what agents are told.
 ## License
 
 By contributing, you agree that your contributions are licensed under the
-project's dual license: the Apache License 2.0 for non-commercial use, and a
-commercial license for commercial use. See [LICENSE.md](LICENSE.md).
+project's license, the Creative Commons Attribution-NonCommercial-NoDerivatives
+4.0 International license (CC BY-NC-ND 4.0). See [LICENSE.md](LICENSE.md).

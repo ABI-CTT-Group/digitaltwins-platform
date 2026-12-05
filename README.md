@@ -6,7 +6,7 @@
 ![Docker](https://img.shields.io/badge/docker-enabled-blue)
 ![Contributors](https://img.shields.io/github/contributors/ABI-CTT-Group/digitaltwins-platform?color=brightgreen)
 
-[![License](https://img.shields.io/badge/license-Apache--2.0%20(non--commercial)%20%2B%20commercial-blue)](LICENSE.md)
+[![License](https://img.shields.io/badge/license-CC%20BY--NC--ND%204.0-lightgrey)](LICENSE.md)
 
 ## Table of contents
 * [Introduction](#introduction)
@@ -163,7 +163,7 @@ To report an issue or suggest a new feature, please use the [issues page](https:
 Fork this repository and submit a pull request to contribute. Before doing so, please read our [Code of Conduct](CODE_OF_CONDUCT.md) and [Contributing Guidelines](CONTRIBUTING.md). A pull request template is provided to help developers describe their contribution, mention the issues related to the pull request, and describe how they tested it. Run the unit tests with `make test` before opening a pull request; see [docs/testing.md](docs/testing.md).
 
 ## License
-The Digital Twins platform is dual-licensed. You may use, modify and distribute it under the Apache License 2.0 for non-commercial purposes such as research, education, personal projects or internal non-production testing. Any commercial use, including in products, services or production systems, needs a commercial license from the copyright holder. See [LICENSE.md](LICENSE.md) for the full terms.
+The Digital Twins platform is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International license (CC BY-NC-ND 4.0). You may copy and share it, unmodified and with attribution, for non-commercial purposes only. You may not share modified versions. See [LICENSE.md](LICENSE.md) for the full terms.
 
 ## Team
 

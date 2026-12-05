@@ -1,7 +1,7 @@
 # Relicense the portal under Apache 2.0
 
 - **Date:** 2026-10-27
-- **Status:** Accepted
+- **Status:** Superseded by [2026-12-06-license-cc-by-nc-nd.md](2026-12-06-license-cc-by-nc-nd.md)
 
 ## Context
 
