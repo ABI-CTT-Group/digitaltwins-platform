@@ -187,4 +187,4 @@ builder's tests, which check that template.
 - [The FHIR annotation is optional, and only an annotated item is published to FHIR](../../docs/decisions/2026-11-06-optional-fhir-annotation.md)
 - [Register only SDS workflow packages in the portal, for now](../../docs/decisions/2026-11-06-sds-only-workflow-registration.md)
 - [Accept SDS-packaged tools in the portal tool wizard](../../docs/decisions/2026-10-01-accept-sds-packages-in-tool-wizard.md)
-- [Relicense the portal under Apache 2.0](../../docs/decisions/2026-10-27-relicense-portal-apache-2.md)
+- [License the platform under CC BY-NC-ND 4.0](../../docs/decisions/2026-12-06-license-cc-by-nc-nd.md) (supersedes [Relicense the portal under Apache 2.0](../../docs/decisions/2026-10-27-relicense-portal-apache-2.md))

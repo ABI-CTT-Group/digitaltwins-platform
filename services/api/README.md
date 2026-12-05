@@ -5,7 +5,7 @@ A Python tool for interacting with the 12 LABOURS Digital Twins platform
 [![Contributors][contributors-shield]][contributors-url]
 [![Stargazers][stars-shield]][stars-url]
 [![GitHub issues-closed](https://img.shields.io/github/issues-closed/ABI-CTT-Group/digitaltwins-platform.svg)](https://github.com/ABI-CTT-Group/digitaltwins-platform/issues?q=is%3Aissue+is%3Aclosed)
-[![apache License][license-shield]][license-url]
+[![License][license-shield]][license-url]
 [![Contributor Covenant](https://img.shields.io/badge/Contributor%20Covenant-2.1-4baaaa.svg)](CODE_OF_CONDUCT.md)
 [![PyPI version fury.io](https://badge.fury.io/py/digitaltwins.svg)](https://pypi.python.org/pypi/digitaltwins)
 <!--* [![Issues][issues-shield]][issues-url] -->
@@ -334,7 +334,7 @@ To report an issue or suggest a new feature, please use the [issues page](https:
 Fork this repository and submit a pull request to contribute. Before doing so, please read our [Code of Conduct](https://github.com/ABI-CTT-Group/digitaltwins-platform/blob/main/services/api/CODE_OF_CONDUCT.md) and [Contributing Guidelines](https://github.com/ABI-CTT-Group/digitaltwins-platform#contributing). Pull request templates are provided to help developers describe their contribution, mention the issues related to the pull request, and describe their testing environment. 
 
 ## License
-The Digital Twins platform API is fully open source and distributed under the very permissive Apache License 2.0. See [LICENSE](https://github.com/ABI-CTT-Group/digitaltwins-platform/blob/main/services/api/LICENSE) for more information.
+The Digital Twins platform API is distributed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International license (CC BY-NC-ND 4.0). See [LICENSE](https://github.com/ABI-CTT-Group/digitaltwins-platform/blob/main/services/api/LICENSE) for more information.
 
 ## Team
 - Chinchien Lin (12L, CTT, BBRG)
